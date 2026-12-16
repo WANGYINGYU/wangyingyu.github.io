@@ -3,6 +3,19 @@
 
 
 
+@article{wang2026sdfba,
+  abbr={arXiv},
+  author={<em><b>Wang</b></em>, <em><b>Yingyu</b></em> AND Li, Tiancheng AND Wu, Lan AND Zhao, Liang AND Huang, Shoudong},
+  title={{SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM}},
+  journal={arXiv preprint arXiv:2611.38137},
+  year={2026},
+  note={Source code will be released upon acceptance.},
+  abstract={Signed distance fields (SDFs) provide continuous representations for dense geometric mapping, but in conventional tracking and fusion pipelines, pose errors can become embedded in the reconstructed geometry when observations are integrated using imperfect pose estimates. We present SDF-BA, a geometric bundle adjustment formulation that jointly optimizes robot poses and truncated signed distance field (TSDF) values from LiDAR range observations. A central formulation challenge is to establish geometric observation–map constraints from range observations, since signed distances inferred from locally observed surfaces do not, in general, coincide with the corresponding values of the global SDF. To address this challenge, we exploit the geometric relationships among signed distances, field gradients, and surface locations to construct pose-dependent observation–map constraints directly in the SDF domain. The resulting nonlinear least squares formulation uses range observations to jointly constrain the robot trajectory, the zero-level surface, and off-surface TSDF values within a unified geometric objective, rather than treating the map solely as a fixed reference for pose estimation. To maintain computational tractability, we introduce a compact TSDF optimization state. For large-scale environments, we integrate SDF-BA into a submap-based SLAM framework that jointly optimizes robot poses and TSDF values within local submaps and aligns the submaps through direct SDF-based graph optimization. Extensive experiments on public LiDAR datasets evaluate trajectory accuracy, reconstruction quality, robustness, and computational efficiency. The results show improved trajectory accuracy and reconstruction quality over representative state-of-the-art approaches, while ablation studies demonstrate the benefits of joint pose–map optimization and geometric constraints beyond the zero-level surface.},
+  arxiv={2611.38137},
+  preview={sdf-ba-preview.gif},
+  selected={true}
+}
+
 @INPROCEEDINGS{Zhao-RSS-22, 
     abbr={RSS},
     AUTHOR    = {Zhao, Liang AND <em><b>Wang</b></em>, <em><b>Yingyu</b></em> AND Huang, Shoudong}, 
